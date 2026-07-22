@@ -1,0 +1,38 @@
+[project]
+name = "win-health"
+version = "0.1.0"
+description = "Professional Windows Health Check"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Maria Fernanda" }
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py313"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "UP",
+    "B"
+]
+
+[tool.pytest.ini_options]
+testpaths = [
+    "tests"
+]
+pythonpath = [
+    "src"
+]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
